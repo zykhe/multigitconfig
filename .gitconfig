@@ -1,0 +1,15 @@
+
+# Mac config
+[include]
+  path = ~/.gitconfig-something
+
+[includeIf "gitdir:~/whatever/**"]
+  path = ~/.gitconfig-whatever
+
+
+# Linux config
+[include]
+  path = ./.gitconfig-something
+
+[includeIf "gitdir:/home/YOUR_USER/whatever/"]
+  path = ./.gitconfig-whatever

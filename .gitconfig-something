@@ -1,0 +1,5 @@
+[user]
+	email = something@email.com
+	name = something
+[core]
+    sshCommand = "ssh -i ~/.ssh/something_ed25519"
